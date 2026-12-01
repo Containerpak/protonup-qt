@@ -4,7 +4,7 @@
   "name": "ProtonUp-Qt",
   "description": "Install and manage Wine and Proton compatibility tools.",
   "version": "2.15.1",
-  "image": "ghcr.io/containerpak/protonup-qt@sha256:ba8c507f84c808b7fafa0fd02f78f6caa68bb9887ec25fec1c6f3682dc058e59",
+  "image": "ghcr.io/containerpak/protonup-qt@sha256:48b5de9e05a988cf6c72495d8a5743f7751c15d517a53c554f7302019c43f361",
   "binaries": [
     "/usr/bin/protonup-qt"
   ],
